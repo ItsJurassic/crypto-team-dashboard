@@ -5,16 +5,16 @@
  "reason": "Desk data is private. Open the dashboard and sign in.",
  "prices": {
   "BTC": {
-   "price": 46866,
-   "chg24": -1.48927
+   "price": 47734,
+   "chg24": 2.01616
   },
   "ETH": {
-   "price": 1442.84,
-   "chg24": -1.7814
+   "price": 1459.19,
+   "chg24": 1.29902
   }
  },
- "prices_as_of": "2:29 PM CT",
- "updated": "Dec 12, 2026, 8:02 AM CT",
+ "prices_as_of": "12:23 PM CT",
+ "updated": "Dec 12, 2026, 12:24 PM CT",
  "url": "https://itsjurassic.github.io/crypto-team-dashboard/sunny-ai/seedling.html",
  "public_prices_only": true
 }
